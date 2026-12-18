@@ -36,6 +36,16 @@ Contracts often let a company raise fees once a year, up to a cap and after a no
 
 **Screens in the Demo:** Impact · By Client · Price-Increase List · Notice Deadlines · Letter Campaign · Checks · Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **FY27 Impact and Full-Year Impact** | Revenue impact of the price increase in FY27 and over a full year, after contract caps. |
+| **Increase the Forecast Assumes** | The price increase already built into the forecast. |
+| **Net Change Against the Forecast** | The difference between the planned price-increase impact and the increase the forecast assumes. |
+| **Increase Used per Client** | The lower of the selected percent and the contract cap; the percent where there is no cap; the index for index-linked clauses. |
+| **Letters Sent and Deadlines Missed** | Letters sent, and letters sent after the notice deadline or not sent once it passed, which lose the increase for the year. |
+
 ## How It Works
 
 ```text
